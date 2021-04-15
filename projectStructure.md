@@ -15,6 +15,7 @@ the overall collection of endpoints is grouped into several blueprints, each res
 * query_viewer (applying Stylesheet to display queries from XML syntax)
 * survey_analyzer (downloading and analyzing data from SurveyGizmo v4 to v5 update)
 
+In addition several blueprints exist, which are created to achieve thought-of functionalaties and future developments:
 
 * wheel (started creation of donuts for SDG assignment display)
 * keywords (extraction of keywords from indexed data, not maintained)
