@@ -1,0 +1,3 @@
+The query executor is designed as a purely RESTful web service. It does not provide any html rendered pages, but rather exposes a number of endpoints delivering and accepting data. The FLASK framework (https://flask.palletsprojects.com/en/1.1.x/) is used to create the endpoints. 
+
+the query executor makes use of the application factory pattern (https://flask.palletsprojects.com/en/1.1.x/patterns/appfactories/) with the creation of an flask instance triggered by the create_app() function in the app/__ini__.py.
