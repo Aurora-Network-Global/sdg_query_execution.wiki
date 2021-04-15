@@ -24,3 +24,4 @@ In addition several blueprints exist, which are created to achieve thought-of fu
 * crossref (using crossref fuzzy search tzo obtain EIDs)
 * main (abandoned start of implementing html pages)
 
+each of the blueprints resides in its own module within the app folder. Each contains a XXX_routes.py, defining the individual endpoints.
